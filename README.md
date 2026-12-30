@@ -199,6 +199,10 @@ go test ./...
 ## Credits & Acknowledgements
 
 * **Hanashiro Yuriku | Dionisius Geovanni Caesario**
+* **Claude Code** - *AI Pair Programmer*
+  Checked this README against the code, brought it into the shared format, and fixed the broken build.
+* **Yuriku & Agents** - *Personal AI team, powered by Claude*
+  Tokiha (Application Maintainer): checks this README against the shared format, and its entry in the shared project list.
 * Based on the [Ayaka Template](https://github.com/HanashiroYuriku/ayaka) by Hanashiro Yuriku.
 
 **Disclaimer:** *The name Furina is inspired by a character from Genshin Impact. This project is open-source, purely for personal/educational purposes, and is not affiliated with, endorsed, or sponsored by HoYoverse/Cognosphere.*
