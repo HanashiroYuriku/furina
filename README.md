@@ -2,7 +2,7 @@
 
 Furina is a backend API that will track Genshin Impact materials: what a character or weapon still needs, and what can be farmed today. It is written in Go and built on the [Ayaka template](https://github.com/HanashiroYuriku/ayaka), with Hexagonal Architecture.
 
-> **Status:** in development. Accounts, email verification, login and token refresh work. The material features (daily domains, ascension calculator, inventory) are planned and not built yet, see [Known Limitations](#known-limitations).
+> **Status:** on hold. Accounts, email verification, login and token refresh work. The material features (daily domains, ascension calculator, inventory) are planned and not built yet, see [Known Limitations](#known-limitations).
 
 ## Technical Specifications
 
